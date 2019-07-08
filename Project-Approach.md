@@ -6,7 +6,7 @@
 
 SURF gathers features based on gradients and the defining gradients of the image are collected as key points as described in the diagram below:
 
-![](images/feature_extraction.jpeg)
+![](https://raw.githubusercontent.com/ssajnani/CompareImages/production/images/feature_extraction.jpeg)
 
 
 5) One class and four python module files were created. 
@@ -18,7 +18,7 @@ SURF gathers features based on gradients and the defining gradients of the image
 
 The above design choices are summarized in the diagram below:
 
-![](images/design_diagram.png)
+![](https://raw.githubusercontent.com/ssajnani/CompareImages/production/images/design_diagram.png)
 
 
 
