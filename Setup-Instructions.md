@@ -1,8 +1,3 @@
-# Compare Pairs of Images Project
-
-
-## Setup Instructions
-
 ### Windows:
 
 1) Install Python 3.7.3 by downloading and running the executable from here: https://www.python.org/downloads/release/python-373/
